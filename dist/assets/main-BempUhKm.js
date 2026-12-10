@@ -1,0 +1,1 @@
+import{j as t,C as r,s as e,p as o,T as i,t as s,c as n,r as a}from"./styles-w-LI-XyV.js";function c(){return t.jsx(r,{product:s,initialDecorations:i,pricingService:o,shopifyClient:e})}n(document.getElementById("root")).render(t.jsx(a.StrictMode,{children:t.jsx(c,{})}));
